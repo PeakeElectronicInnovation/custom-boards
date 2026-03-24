@@ -1,0 +1,1264 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+                              build/orc_io_xtlless/flash_samd51.o (memcpy)
+/usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+                              build/orc_io_xtlless/cdc_enumerate.o (memset)
+/usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+                              build/orc_io_xtlless/cdc_enumerate.o (strlen)
+
+Allocating common symbols
+Common symbol       size              file
+
+b_sharp_received    0x1               build/orc_io_xtlless/usart_sam_ba.o
+block_erased        0x80              build/orc_io_xtlless/flash_samd51.o
+timerHigh           0x4               build/orc_io_xtlless/utils.o
+j                   0x1               build/orc_io_xtlless/sam_ba_monitor.o
+idx_rx_write        0x1               build/orc_io_xtlless/usart_sam_ba.o
+size_of_data        0x2               build/orc_io_xtlless/usart_sam_ba.o
+ctrlOutCache        0x44              build/orc_io_xtlless/cdc_enumerate.o
+length              0x4               build/orc_io_xtlless/sam_ba_monitor.o
+ptr                 0x4               build/orc_io_xtlless/sam_ba_monitor.o
+command             0x1               build/orc_io_xtlless/sam_ba_monitor.o
+resetHorizon        0x4               build/orc_io_xtlless/utils.o
+idx_tx_read         0x1               build/orc_io_xtlless/usart_sam_ba.o
+i                   0x4               build/orc_io_xtlless/sam_ba_monitor.o
+buffer_tx_usart     0x80              build/orc_io_xtlless/usart_sam_ba.o
+error_timeout       0x1               build/orc_io_xtlless/usart_sam_ba.o
+usb_endpoint_table  0x100             build/orc_io_xtlless/cdc_enumerate.o
+data                0x41              build/orc_io_xtlless/sam_ba_monitor.o
+mode_of_transfer    0x1               build/orc_io_xtlless/usart_sam_ba.o
+ptr_data            0x4               build/orc_io_xtlless/sam_ba_monitor.o
+idx_rx_read         0x1               build/orc_io_xtlless/usart_sam_ba.o
+sp                  0x4               build/orc_io_xtlless/sam_ba_monitor.o
+current_number      0x4               build/orc_io_xtlless/sam_ba_monitor.o
+idx_tx_write        0x1               build/orc_io_xtlless/usart_sam_ba.o
+row_same            0x1000            build/orc_io_xtlless/flash_samd51.o
+endpointCache       0x220             build/orc_io_xtlless/cdc_enumerate.o
+u32tmp              0x4               build/orc_io_xtlless/sam_ba_monitor.o
+buffer_rx_usart     0x80              build/orc_io_xtlless/usart_sam_ba.o
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/flash_samd51.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/flash_samd51.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/flash_samd51.o
+ .text.flash_erase_block
+                0x0000000000000000       0x20 build/orc_io_xtlless/flash_samd51.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/init_samd51.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/init_samd51.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/init_samd51.o
+ .data.current_cpu_frequency_MHz
+                0x0000000000000000        0x4 build/orc_io_xtlless/init_samd51.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/startup_samd51.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/startup_samd51.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/startup_samd51.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/usart_sam_ba.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/usart_sam_ba.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_open
+                0x0000000000000000       0x68 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_close
+                0x0000000000000000        0xc build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_putc
+                0x0000000000000000       0x14 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_getc
+                0x0000000000000000       0x10 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_sharp_received
+                0x0000000000000000       0x24 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_is_rx_ready
+                0x0000000000000000       0x10 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_readc
+                0x0000000000000000       0x20 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_putdata
+                0x0000000000000000       0x24 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_getdata
+                0x0000000000000000       0x14 build/orc_io_xtlless/usart_sam_ba.o
+ .text.getbytes
+                0x0000000000000000       0x84 build/orc_io_xtlless/usart_sam_ba.o
+ .text.getPacket
+                0x0000000000000000       0x84 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_putdata_xmd
+                0x0000000000000000      0x148 build/orc_io_xtlless/usart_sam_ba.o
+ .text.usart_getdata_xmd
+                0x0000000000000000       0xd8 build/orc_io_xtlless/usart_sam_ba.o
+ COMMON         0x0000000000000000      0x10c build/orc_io_xtlless/usart_sam_ba.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/screen.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/screen.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/screen.o
+ .debug_info    0x0000000000000000      0x931 build/orc_io_xtlless/screen.o
+ .debug_abbrev  0x0000000000000000      0x197 build/orc_io_xtlless/screen.o
+ .debug_aranges
+                0x0000000000000000       0x18 build/orc_io_xtlless/screen.o
+ .debug_line    0x0000000000000000      0x131 build/orc_io_xtlless/screen.o
+ .debug_str     0x0000000000000000      0x604 build/orc_io_xtlless/screen.o
+ .comment       0x0000000000000000       0x80 build/orc_io_xtlless/screen.o
+ .ARM.attributes
+                0x0000000000000000       0x33 build/orc_io_xtlless/screen.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/images.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/images.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/images.o
+ .rodata.arrowLogo
+                0x0000000000000000       0x39 build/orc_io_xtlless/images.o
+ .rodata.fileLogo
+                0x0000000000000000       0x4a build/orc_io_xtlless/images.o
+ .rodata.font8  0x0000000000000000      0x240 build/orc_io_xtlless/images.o
+ .rodata.pendriveLogo
+                0x0000000000000000       0x3e build/orc_io_xtlless/images.o
+ .debug_info    0x0000000000000000      0x118 build/orc_io_xtlless/images.o
+ .debug_abbrev  0x0000000000000000       0x66 build/orc_io_xtlless/images.o
+ .debug_aranges
+                0x0000000000000000       0x18 build/orc_io_xtlless/images.o
+ .debug_line    0x0000000000000000       0x90 build/orc_io_xtlless/images.o
+ .debug_str     0x0000000000000000      0x1b0 build/orc_io_xtlless/images.o
+ .comment       0x0000000000000000       0x80 build/orc_io_xtlless/images.o
+ .ARM.attributes
+                0x0000000000000000       0x33 build/orc_io_xtlless/images.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/utils.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/utils.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/utils.o
+ .text.panic    0x0000000000000000        0x4 build/orc_io_xtlless/utils.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/cdc_enumerate.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/cdc_enumerate.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/cdc_enumerate.o
+ .text.USB_Read
+                0x0000000000000000        0x8 build/orc_io_xtlless/cdc_enumerate.o
+ .text.AT91F_USB_SendZlp
+                0x0000000000000000       0x1c build/orc_io_xtlless/cdc_enumerate.o
+ .text.reset_ep
+                0x0000000000000000       0x30 build/orc_io_xtlless/cdc_enumerate.o
+ .text.stall_ep
+                0x0000000000000000       0x24 build/orc_io_xtlless/cdc_enumerate.o
+ .text.cdc_is_rx_ready
+                0x0000000000000000       0x18 build/orc_io_xtlless/cdc_enumerate.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/fat.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/fat.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/fat.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/main.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/main.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/main.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/msc.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/msc.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/msc.o
+ .text.msc_reset
+                0x0000000000000000       0x1c build/orc_io_xtlless/msc.o
+ .text.udd_ep_set_halt
+                0x0000000000000000       0x14 build/orc_io_xtlless/msc.o
+ .text.udi_msc_csw_send
+                0x0000000000000000       0x10 build/orc_io_xtlless/msc.o
+ .bss.mscReset  0x0000000000000000        0x1 build/orc_io_xtlless/msc.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/sam_ba_monitor.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/sam_ba_monitor.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/sam_ba_monitor.o
+ .text.sam_ba_monitor_init
+                0x0000000000000000        0x4 build/orc_io_xtlless/sam_ba_monitor.o
+ .text.sam_ba_putdata_term
+                0x0000000000000000        0x4 build/orc_io_xtlless/sam_ba_monitor.o
+ .text.call_applet
+                0x0000000000000000       0x20 build/orc_io_xtlless/sam_ba_monitor.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/uart_driver.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/uart_driver.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/uart_driver.o
+ .text.uart_get_sercom_index
+                0x0000000000000000       0x38 build/orc_io_xtlless/uart_driver.o
+ .text.uart_basic_init
+                0x0000000000000000       0x60 build/orc_io_xtlless/uart_driver.o
+ .text.uart_disable
+                0x0000000000000000       0x14 build/orc_io_xtlless/uart_driver.o
+ .text.uart_write_byte
+                0x0000000000000000        0xc build/orc_io_xtlless/uart_driver.o
+ .text.uart_read_byte
+                0x0000000000000000       0x2c build/orc_io_xtlless/uart_driver.o
+ .text.uart_write_buffer_polled
+                0x0000000000000000       0x18 build/orc_io_xtlless/uart_driver.o
+ .text.uart_read_buffer_polled
+                0x0000000000000000       0x38 build/orc_io_xtlless/uart_driver.o
+ .rodata        0x0000000000000000       0x20 build/orc_io_xtlless/uart_driver.o
+ .bss.uart_drv_error_flag
+                0x0000000000000000        0x1 build/orc_io_xtlless/uart_driver.o
+ .debug_info    0x0000000000000000     0x2a56 build/orc_io_xtlless/uart_driver.o
+ .debug_abbrev  0x0000000000000000      0x2ad build/orc_io_xtlless/uart_driver.o
+ .debug_loc     0x0000000000000000      0x134 build/orc_io_xtlless/uart_driver.o
+ .debug_aranges
+                0x0000000000000000       0x50 build/orc_io_xtlless/uart_driver.o
+ .debug_ranges  0x0000000000000000       0x40 build/orc_io_xtlless/uart_driver.o
+ .debug_line    0x0000000000000000      0x281 build/orc_io_xtlless/uart_driver.o
+ .debug_str     0x0000000000000000      0xf27 build/orc_io_xtlless/uart_driver.o
+ .comment       0x0000000000000000       0x80 build/orc_io_xtlless/uart_driver.o
+ .debug_frame   0x0000000000000000       0xb0 build/orc_io_xtlless/uart_driver.o
+ .ARM.attributes
+                0x0000000000000000       0x33 build/orc_io_xtlless/uart_driver.o
+ .text          0x0000000000000000        0x0 build/orc_io_xtlless/hid.o
+ .data          0x0000000000000000        0x0 build/orc_io_xtlless/hid.o
+ .bss           0x0000000000000000        0x0 build/orc_io_xtlless/hid.o
+ .text.send_hf2_response
+                0x0000000000000000       0x10 build/orc_io_xtlless/hid.o
+ .text          0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+ .data          0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+ .bss           0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+ .text          0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+ .bss           0x0000000000000000        0x0 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x0000000000000000 0x0000000000004000 xr
+ram              0x0000000020000000 0x0000000000030000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD build/orc_io_xtlless/flash_samd51.o
+LOAD build/orc_io_xtlless/init_samd51.o
+LOAD build/orc_io_xtlless/startup_samd51.o
+LOAD build/orc_io_xtlless/usart_sam_ba.o
+LOAD build/orc_io_xtlless/screen.o
+LOAD build/orc_io_xtlless/images.o
+LOAD build/orc_io_xtlless/utils.o
+LOAD build/orc_io_xtlless/cdc_enumerate.o
+LOAD build/orc_io_xtlless/fat.o
+LOAD build/orc_io_xtlless/main.o
+LOAD build/orc_io_xtlless/msc.o
+LOAD build/orc_io_xtlless/sam_ba_monitor.o
+LOAD build/orc_io_xtlless/uart_driver.o
+LOAD build/orc_io_xtlless/hid.o
+START GROUP
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/thumb/v7e-m/libgcc.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/thumb/v7e-m/libgcc.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libc_nano.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/thumb/v7e-m/libgcc.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libc_nano.a
+LOAD /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libnosys.a
+END GROUP
+                0x000000000000c000                STACK_SIZE = DEFINED (STACK_SIZE)?STACK_SIZE:DEFINED (__stack_size__)?__stack_size__:0xc000
+
+.text           0x0000000000000000     0x2240
+                0x0000000000000000                . = ALIGN (0x4)
+                0x0000000000000000                _sfixed = .
+ *(.vectors .vectors.*)
+ .vectors       0x0000000000000000      0x264 build/orc_io_xtlless/startup_samd51.o
+                0x0000000000000000                exception_table
+ *(.text .text.* .gnu.linkonce.t.*)
+ .text.flash_erase_to_end
+                0x0000000000000264       0x34 build/orc_io_xtlless/flash_samd51.o
+                0x0000000000000264                flash_erase_to_end
+ .text.copy_words
+                0x0000000000000298       0x18 build/orc_io_xtlless/flash_samd51.o
+                0x0000000000000298                copy_words
+ .text.flash_write_words
+                0x00000000000002b0       0x6c build/orc_io_xtlless/flash_samd51.o
+                0x00000000000002b0                flash_write_words
+ .text.flash_write_row
+                0x000000000000031c      0x17c build/orc_io_xtlless/flash_samd51.o
+                0x000000000000031c                flash_write_row
+ .text.system_init
+                0x0000000000000498       0xd0 build/orc_io_xtlless/init_samd51.o
+                0x0000000000000498                system_init
+ .text.SysTick_Handler
+                0x0000000000000568        0x4 build/orc_io_xtlless/init_samd51.o
+                0x0000000000000568                SysTick_Handler
+ .text.Dummy_Handler
+                0x000000000000056c        0x4 build/orc_io_xtlless/startup_samd51.o
+                0x000000000000056c                EIC_5_Handler
+                0x000000000000056c                SERCOM0_2_Handler
+                0x000000000000056c                DebugMon_Handler
+                0x000000000000056c                EIC_13_Handler
+                0x000000000000056c                EVSYS_0_Handler
+                0x000000000000056c                TCC1_3_Handler
+                0x000000000000056c                DAC_3_Handler
+                0x000000000000056c                TRNG_Handler
+                0x000000000000056c                HardFault_Handler
+                0x000000000000056c                TC2_Handler
+                0x000000000000056c                PDEC_2_Handler
+                0x000000000000056c                EIC_4_Handler
+                0x000000000000056c                AC_Handler
+                0x000000000000056c                SERCOM3_1_Handler
+                0x000000000000056c                TCC2_3_Handler
+                0x000000000000056c                SERCOM3_2_Handler
+                0x000000000000056c                PendSV_Handler
+                0x000000000000056c                NMI_Handler
+                0x000000000000056c                TC7_Handler
+                0x000000000000056c                ADC1_1_Handler
+                0x000000000000056c                EVSYS_3_Handler
+                0x000000000000056c                PDEC_0_Handler
+                0x000000000000056c                QSPI_Handler
+                0x000000000000056c                TCC0_0_Handler
+                0x000000000000056c                EIC_3_Handler
+                0x000000000000056c                TAL_0_Handler
+                0x000000000000056c                DAC_2_Handler
+                0x000000000000056c                SERCOM0_0_Handler
+                0x000000000000056c                RTC_Handler
+                0x000000000000056c                UsageFault_Handler
+                0x000000000000056c                SERCOM4_0_Handler
+                0x000000000000056c                EIC_10_Handler
+                0x000000000000056c                SERCOM0_3_Handler
+                0x000000000000056c                EIC_11_Handler
+                0x000000000000056c                EIC_9_Handler
+                0x000000000000056c                OSC32KCTRL_Handler
+                0x000000000000056c                TCC2_1_Handler
+                0x000000000000056c                SUPC_1_Handler
+                0x000000000000056c                TCC0_5_Handler
+                0x000000000000056c                TCC0_6_Handler
+                0x000000000000056c                SERCOM6_2_Handler
+                0x000000000000056c                EVSYS_1_Handler
+                0x000000000000056c                TCC1_4_Handler
+                0x000000000000056c                TC6_Handler
+                0x000000000000056c                DMAC_0_Handler
+                0x000000000000056c                WDT_Handler
+                0x000000000000056c                CAN0_Handler
+                0x000000000000056c                EIC_8_Handler
+                0x000000000000056c                EIC_15_Handler
+                0x000000000000056c                SERCOM6_0_Handler
+                0x000000000000056c                SERCOM5_0_Handler
+                0x000000000000056c                TC4_Handler
+                0x000000000000056c                TC1_Handler
+                0x000000000000056c                OSCCTRL_4_Handler
+                0x000000000000056c                SERCOM4_3_Handler
+                0x000000000000056c                EIC_12_Handler
+                0x000000000000056c                DMAC_4_Handler
+                0x000000000000056c                TCC4_2_Handler
+                0x000000000000056c                PAC_Handler
+                0x000000000000056c                TCC1_0_Handler
+                0x000000000000056c                USB_0_Handler
+                0x000000000000056c                OSCCTRL_0_Handler
+                0x000000000000056c                EIC_0_Handler
+                0x000000000000056c                OSCCTRL_3_Handler
+                0x000000000000056c                SERCOM4_1_Handler
+                0x000000000000056c                TC3_Handler
+                0x000000000000056c                Dummy_Handler
+                0x000000000000056c                TCC3_0_Handler
+                0x000000000000056c                TCC2_2_Handler
+                0x000000000000056c                SERCOM5_1_Handler
+                0x000000000000056c                TCC1_1_Handler
+                0x000000000000056c                DMAC_2_Handler
+                0x000000000000056c                ADC0_0_Handler
+                0x000000000000056c                SERCOM0_1_Handler
+                0x000000000000056c                OSCCTRL_2_Handler
+                0x000000000000056c                ADC1_0_Handler
+                0x000000000000056c                TCC1_2_Handler
+                0x000000000000056c                SERCOM7_1_Handler
+                0x000000000000056c                USB_1_Handler
+                0x000000000000056c                PM_Handler
+                0x000000000000056c                SERCOM6_3_Handler
+                0x000000000000056c                SERCOM2_3_Handler
+                0x000000000000056c                DAC_4_Handler
+                0x000000000000056c                TCC3_2_Handler
+                0x000000000000056c                SERCOM7_0_Handler
+                0x000000000000056c                TCC0_2_Handler
+                0x000000000000056c                DMAC_1_Handler
+                0x000000000000056c                TCC4_0_Handler
+                0x000000000000056c                SERCOM7_3_Handler
+                0x000000000000056c                USB_3_Handler
+                0x000000000000056c                SERCOM7_2_Handler
+                0x000000000000056c                CAN1_Handler
+                0x000000000000056c                TCC2_0_Handler
+                0x000000000000056c                PDEC_1_Handler
+                0x000000000000056c                MemManage_Handler
+                0x000000000000056c                TCC4_1_Handler
+                0x000000000000056c                SERCOM5_3_Handler
+                0x000000000000056c                USB_2_Handler
+                0x000000000000056c                SVC_Handler
+                0x000000000000056c                SERCOM6_1_Handler
+                0x000000000000056c                SDHC0_Handler
+                0x000000000000056c                SERCOM1_1_Handler
+                0x000000000000056c                I2S_Handler
+                0x000000000000056c                EIC_2_Handler
+                0x000000000000056c                PCC_Handler
+                0x000000000000056c                DAC_0_Handler
+                0x000000000000056c                TCC0_1_Handler
+                0x000000000000056c                SERCOM1_3_Handler
+                0x000000000000056c                EIC_6_Handler
+                0x000000000000056c                OSCCTRL_1_Handler
+                0x000000000000056c                SERCOM1_0_Handler
+                0x000000000000056c                PUKCC_Handler
+                0x000000000000056c                SERCOM2_1_Handler
+                0x000000000000056c                SERCOM1_2_Handler
+                0x000000000000056c                SERCOM3_0_Handler
+                0x000000000000056c                EIC_1_Handler
+                0x000000000000056c                SERCOM4_2_Handler
+                0x000000000000056c                EVSYS_4_Handler
+                0x000000000000056c                EIC_7_Handler
+                0x000000000000056c                NVMCTRL_1_Handler
+                0x000000000000056c                SERCOM5_2_Handler
+                0x000000000000056c                SERCOM3_3_Handler
+                0x000000000000056c                ADC0_1_Handler
+                0x000000000000056c                SERCOM2_2_Handler
+                0x000000000000056c                TCC3_1_Handler
+                0x000000000000056c                EIC_14_Handler
+                0x000000000000056c                DAC_1_Handler
+                0x000000000000056c                NVMCTRL_0_Handler
+                0x000000000000056c                TAL_1_Handler
+                0x000000000000056c                MCLK_Handler
+                0x000000000000056c                EVSYS_2_Handler
+                0x000000000000056c                SUPC_0_Handler
+                0x000000000000056c                BusFault_Handler
+                0x000000000000056c                FREQM_Handler
+                0x000000000000056c                TC0_Handler
+                0x000000000000056c                TCC0_3_Handler
+                0x000000000000056c                DMAC_3_Handler
+                0x000000000000056c                TCC0_4_Handler
+                0x000000000000056c                RAMECC_Handler
+                0x000000000000056c                TC5_Handler
+                0x000000000000056c                SERCOM2_0_Handler
+                0x000000000000056c                AES_Handler
+                0x000000000000056c                ICM_Handler
+ .text.Reset_Handler
+                0x0000000000000570       0x74 build/orc_io_xtlless/startup_samd51.o
+                0x0000000000000570                Reset_Handler
+ .text.add_crc  0x00000000000005e4       0x58 build/orc_io_xtlless/usart_sam_ba.o
+                0x00000000000005e4                add_crc
+ .text.NVIC_SystemReset
+                0x000000000000063c       0x20 build/orc_io_xtlless/utils.o
+ .text.delay    0x000000000000065c       0x28 build/orc_io_xtlless/utils.o
+                0x000000000000065c                delay
+ .text.writeNum
+                0x0000000000000684       0x40 build/orc_io_xtlless/utils.o
+                0x0000000000000684                writeNum
+ .text.resetIntoApp
+                0x00000000000006c4       0x14 build/orc_io_xtlless/utils.o
+                0x00000000000006c4                resetIntoApp
+ .text.timerTick
+                0x00000000000006d8       0x3c build/orc_io_xtlless/utils.o
+                0x00000000000006d8                timerTick
+ .text.resetIntoBootloader
+                0x0000000000000714       0x14 build/orc_io_xtlless/utils.o
+                0x0000000000000714                resetIntoBootloader
+ .text.led_tick
+                0x0000000000000728       0x60 build/orc_io_xtlless/utils.o
+                0x0000000000000728                led_tick
+ .text.led_signal
+                0x0000000000000788       0x1c build/orc_io_xtlless/utils.o
+                0x0000000000000788                led_signal
+ .text.led_init
+                0x00000000000007a4        0x4 build/orc_io_xtlless/utils.o
+                0x00000000000007a4                led_init
+ .text.RGBLED_set_color
+                0x00000000000007a8        0x4 build/orc_io_xtlless/utils.o
+                0x00000000000007a8                RGBLED_set_color
+ .text.AT91F_InitUSB
+                0x00000000000007ac      0x108 build/orc_io_xtlless/cdc_enumerate.o
+                0x00000000000007ac                AT91F_InitUSB
+ .text.USB_ReadCore
+                0x00000000000008b4       0xe4 build/orc_io_xtlless/cdc_enumerate.o
+                0x00000000000008b4                USB_ReadCore
+ .text.USB_ReadBlocking
+                0x0000000000000998       0x24 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000998                USB_ReadBlocking
+ .text.USB_WriteCore
+                0x00000000000009bc       0x88 build/orc_io_xtlless/cdc_enumerate.o
+                0x00000000000009bc                USB_WriteCore
+ .text.USB_Write
+                0x0000000000000a44        0x8 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000a44                USB_Write
+ .text.USB_Ok   0x0000000000000a4c      0x580 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000a4c                USB_Ok
+ .text.usb_init
+                0x0000000000000fcc       0x20 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000fcc                usb_init
+ .text.cdc_write_buf
+                0x0000000000000fec       0x10 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000fec                cdc_write_buf
+ .text.cdc_write_buf_xmd
+                0x0000000000000ffc        0x4 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000000ffc                cdc_write_buf_xmd
+ .text.cdc_read_buf
+                0x0000000000001000       0x20 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000001000                cdc_read_buf
+ .text.cdc_read_buf_xmd
+                0x0000000000001020       0x2c build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000001020                cdc_read_buf_xmd
+ .text.padded_memcpy
+                0x000000000000104c       0x2c build/orc_io_xtlless/fat.o
+                0x000000000000104c                padded_memcpy
+ .text.read_block
+                0x0000000000001078      0x1d4 build/orc_io_xtlless/fat.o
+                0x0000000000001078                read_block
+ .text.write_block
+                0x000000000000124c       0xfc build/orc_io_xtlless/fat.o
+                0x000000000000124c                write_block
+ .text.startup.main
+                0x0000000000001348      0x1a4 build/orc_io_xtlless/main.o
+                0x0000000000001348                main
+ .text.udi_msc_spc_testunitready
+                0x00000000000014ec       0x3c build/orc_io_xtlless/msc.o
+ .text.handover_flash
+                0x0000000000001528       0x34 build/orc_io_xtlless/msc.o
+ .text.udi_msc_sbc_trans
+                0x000000000000155c       0xf0 build/orc_io_xtlless/msc.o
+ .text.udi_msc_sense_fail.constprop.2
+                0x000000000000164c       0x30 build/orc_io_xtlless/msc.o
+ .text.udi_msc_data_send
+                0x000000000000167c       0x6c build/orc_io_xtlless/msc.o
+ .text.udi_msc_spc_mode_sense
+                0x00000000000016e8       0x74 build/orc_io_xtlless/msc.o
+ .text.try_read_cbw
+                0x000000000000175c       0x28 build/orc_io_xtlless/msc.o
+                0x000000000000175c                try_read_cbw
+ .text.handover
+                0x0000000000001784      0x104 build/orc_io_xtlless/msc.o
+ .text.process_msc
+                0x0000000000001888      0x180 build/orc_io_xtlless/msc.o
+                0x0000000000001888                process_msc
+ .text.handoverPrep
+                0x0000000000001a08       0x20 build/orc_io_xtlless/msc.o
+                0x0000000000001a08                handoverPrep
+ .text.put_uint32
+                0x0000000000001a28       0x1c build/orc_io_xtlless/sam_ba_monitor.o
+                0x0000000000001a28                put_uint32
+ .text.sam_ba_monitor_run
+                0x0000000000001a44      0x2fc build/orc_io_xtlless/sam_ba_monitor.o
+                0x0000000000001a44                sam_ba_monitor_run
+ .text.recv_hf2
+                0x0000000000001d40       0x50 build/orc_io_xtlless/hid.o
+                0x0000000000001d40                recv_hf2
+ .text.send_hf2
+                0x0000000000001d90       0xa4 build/orc_io_xtlless/hid.o
+                0x0000000000001d90                send_hf2
+ .text.process_core
+                0x0000000000001e34      0x148 build/orc_io_xtlless/hid.o
+                0x0000000000001e34                process_core
+ .text.process_hid
+                0x0000000000001f7c       0x2c build/orc_io_xtlless/hid.o
+                0x0000000000001f7c                process_hid
+ .text.hidHandoverLoop
+                0x0000000000001fa8       0x24 build/orc_io_xtlless/hid.o
+                0x0000000000001fa8                hidHandoverLoop
+ .text.memcpy   0x0000000000001fcc       0x16 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+                0x0000000000001fcc                memcpy
+ .text.memset   0x0000000000001fe2       0x10 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+                0x0000000000001fe2                memset
+ .text          0x0000000000001ff2       0x10 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+                0x0000000000001ff2                strlen
+ *(.glue_7t)
+ .glue_7t       0x0000000000002002        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x0000000000002002        0x0 linker stubs
+ *(.rodata .rodata* .gnu.linkonce.r.*)
+ *fill*         0x0000000000002002        0x2 
+ .rodata        0x0000000000002004       0x10 build/orc_io_xtlless/cdc_enumerate.o
+ .rodata.devDescriptor
+                0x0000000000002014       0x12 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000002014                devDescriptor
+ *fill*         0x0000000000002026        0x2 
+ .rodata.hidDescriptor
+                0x0000000000002028       0x21 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000000002028                hidDescriptor
+ *fill*         0x0000000000002049        0x3 
+ .rodata.str1.4
+                0x000000000000204c       0x20 build/orc_io_xtlless/cdc_enumerate.o
+ .rodata.string_descriptors
+                0x000000000000206c       0x10 build/orc_io_xtlless/cdc_enumerate.o
+ .rodata.BootBlock
+                0x000000000000207c       0x3e build/orc_io_xtlless/fat.o
+ *fill*         0x00000000000020ba        0x2 
+ .rodata.indexFile
+                0x00000000000020bc       0x9c build/orc_io_xtlless/fat.o
+                0x00000000000020bc                indexFile
+ .rodata.info   0x0000000000002158       0x30 build/orc_io_xtlless/fat.o
+ .rodata.infoUf2File
+                0x0000000000002188       0x69 build/orc_io_xtlless/fat.o
+                0x0000000000002188                infoUf2File
+ *fill*         0x00000000000021f1        0x3 
+ .rodata        0x00000000000021f4        0xc build/orc_io_xtlless/msc.o
+ .rodata.process_msc.str1.4
+                0x0000000000002200       0x18 build/orc_io_xtlless/msc.o
+ .rodata.fullVersion
+                0x0000000000002200       0x2a build/orc_io_xtlless/sam_ba_monitor.o
+ *fill*         0x000000000000222a        0x2 
+ .rodata.sam_ba_monitor_run.str1.4
+                0x000000000000222c       0x14 build/orc_io_xtlless/sam_ba_monitor.o
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x0000000000002240                . = ALIGN (0x4)
+ *(.init)
+                0x0000000000002240                . = ALIGN (0x4)
+                0x0000000000002240                __preinit_array_start = .
+ *(.preinit_array)
+                0x0000000000002240                __preinit_array_end = .
+                0x0000000000002240                . = ALIGN (0x4)
+                0x0000000000002240                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                0x0000000000002240                __init_array_end = .
+                0x0000000000002240                . = ALIGN (0x4)
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *crtend.o(.ctors)
+                0x0000000000002240                . = ALIGN (0x4)
+                0x0000000000002240                _efixed = .
+                [!provide]                        PROVIDE (__exidx_start = .)
+
+.vfp11_veneer   0x0000000000002240        0x0
+ .vfp11_veneer  0x0000000000002240        0x0 linker stubs
+
+.v4_bx          0x0000000000002240        0x0
+ .v4_bx         0x0000000000002240        0x0 linker stubs
+
+.iplt           0x0000000000002240        0x0
+ .iplt          0x0000000000002240        0x0 build/orc_io_xtlless/flash_samd51.o
+
+.igot.plt       0x0000000000002240        0x0
+ .igot.plt      0x0000000000002240        0x0 build/orc_io_xtlless/flash_samd51.o
+
+.rel.dyn        0x0000000000002240        0x0
+ .rel.iplt      0x0000000000002240        0x0 build/orc_io_xtlless/flash_samd51.o
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                [!provide]                        PROVIDE (__exidx_end = .)
+                0x0000000000002240                . = ALIGN (0x4)
+                0x0000000000002240                _etext = .
+
+.relocate       0x0000000020000000      0x1d0 load address 0x0000000000002240
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _srelocate = .
+ *(.ramfunc .ramfunc.*)
+ *(.data .data.*)
+ .data.led_tick_step
+                0x0000000020000000        0x1 build/orc_io_xtlless/utils.o
+                0x0000000020000000                led_tick_step
+ .data.limit    0x0000000020000001        0x1 build/orc_io_xtlless/utils.o
+ *fill*         0x0000000020000002        0x2 
+ .data.bosDescriptor
+                0x0000000020000004       0x39 build/orc_io_xtlless/cdc_enumerate.o
+ *fill*         0x000000002000003d        0x3 
+ .data.cfgDescriptor
+                0x0000000020000040       0x99 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000020000040                cfgDescriptor
+ *fill*         0x00000000200000d9        0x3 
+ .data.hidCfgDescriptor
+                0x00000000200000dc        0x9 build/orc_io_xtlless/cdc_enumerate.o
+                0x00000000200000dc                hidCfgDescriptor
+ *fill*         0x00000000200000e5        0x3 
+ .data.line_coding
+                0x00000000200000e8        0x8 build/orc_io_xtlless/cdc_enumerate.o
+ .data.msOS20Descriptor
+                0x00000000200000f0       0xaa build/orc_io_xtlless/cdc_enumerate.o
+ *fill*         0x000000002000019a        0x2 
+ .data.udi_msc_csw
+                0x000000002000019c        0xd build/orc_io_xtlless/msc.o
+ *fill*         0x00000000200001a9        0x3 
+ .data.udi_msc_inquiry_data.17383
+                0x00000000200001ac       0x24 build/orc_io_xtlless/msc.o
+                0x00000000200001d0                . = ALIGN (0x4)
+                0x00000000200001d0                _erelocate = .
+
+.bss            0x00000000200001d0     0x1e10 load address 0x0000000000002410
+                0x00000000200001d0                . = ALIGN (0x4)
+                0x00000000200001d0                _sbss = .
+                0x00000000200001d0                _szero = .
+ *(.bss .bss.*)
+ .bss.crcCache  0x00000000200001d0      0x200 build/orc_io_xtlless/usart_sam_ba.o
+ .bss.led_tick_on
+                0x00000000200003d0        0x1 build/orc_io_xtlless/utils.o
+                0x00000000200003d0                led_tick_on
+ *fill*         0x00000000200003d1        0x3 
+ .bss.now       0x00000000200003d4        0x4 build/orc_io_xtlless/utils.o
+ .bss.signal_end
+                0x00000000200003d8        0x4 build/orc_io_xtlless/utils.o
+ .bss.timerLow  0x00000000200003dc        0x4 build/orc_io_xtlless/utils.o
+ .bss.currentConfiguration
+                0x00000000200003e0        0x1 build/orc_io_xtlless/cdc_enumerate.o
+ *fill*         0x00000000200003e1        0x3 
+ .bss.serial_number
+                0x00000000200003e4       0x21 build/orc_io_xtlless/cdc_enumerate.o
+ *fill*         0x0000000020000405        0x1 
+ .bss.wLength   0x0000000020000406        0x2 build/orc_io_xtlless/cdc_enumerate.o
+ .bss.main_b_cdc_enable
+                0x0000000020000408        0x1 build/orc_io_xtlless/main.o
+ *fill*         0x0000000020000409        0x3 
+ .bss.block_buffer
+                0x000000002000040c      0x200 build/orc_io_xtlless/msc.o
+ .bss.sense.17406
+                0x000000002000060c       0x14 build/orc_io_xtlless/msc.o
+ .bss.udi_msc_capacity.17416
+                0x0000000020000620        0x8 build/orc_io_xtlless/msc.o
+ .bss.udi_msc_cbw
+                0x0000000020000628       0x1f build/orc_io_xtlless/msc.o
+ *fill*         0x0000000020000647        0x1 
+ .bss.udi_msc_sense
+                0x0000000020000648       0x12 build/orc_io_xtlless/msc.o
+ *fill*         0x000000002000065a        0x2 
+ .bss.usbWriteState
+                0x000000002000065c      0x218 build/orc_io_xtlless/msc.o
+ .bss.b_sam_ba_interface_usart
+                0x0000000020000874        0x1 build/orc_io_xtlless/sam_ba_monitor.o
+                0x0000000020000874                b_sam_ba_interface_usart
+ *fill*         0x0000000020000875        0x3 
+ .bss.src_buff_addr.16828
+                0x0000000020000878        0x4 build/orc_io_xtlless/sam_ba_monitor.o
+ .bss.hidbufData
+                0x000000002000087c      0x188 build/orc_io_xtlless/hid.o
+ .bss.webbufData
+                0x0000000020000a04      0x188 build/orc_io_xtlless/hid.o
+ *(COMMON)
+ COMMON         0x0000000020000b8c     0x1080 build/orc_io_xtlless/flash_samd51.o
+                0x0000000020000b8c                block_erased
+                0x0000000020000c0c                row_same
+ COMMON         0x0000000020001c0c        0x8 build/orc_io_xtlless/utils.o
+                0x0000000020001c0c                timerHigh
+                0x0000000020001c10                resetHorizon
+ COMMON         0x0000000020001c14      0x364 build/orc_io_xtlless/cdc_enumerate.o
+                0x0000000020001c14                ctrlOutCache
+                0x0000000020001c58                usb_endpoint_table
+                0x0000000020001d58                endpointCache
+ COMMON         0x0000000020001f78       0x68 build/orc_io_xtlless/sam_ba_monitor.o
+                0x0000000020001f78                j
+                0x0000000020001f7c                length
+                0x0000000020001f80                ptr
+                0x0000000020001f84                command
+                0x0000000020001f88                i
+                0x0000000020001f8c                data
+                0x0000000020001fd0                ptr_data
+                0x0000000020001fd4                sp
+                0x0000000020001fd8                current_number
+                0x0000000020001fdc                u32tmp
+                0x0000000020001fe0                . = ALIGN (0x4)
+                0x0000000020001fe0                _ebss = .
+                0x0000000020001fe0                _ezero = .
+
+.stack          0x0000000020001fe0     0xc000 load address 0x0000000000004220
+                0x0000000020001fe0                . = ALIGN (0x8)
+                0x0000000020001fe0                _sstack = .
+                0x000000002000dfe0                . = (. + STACK_SIZE)
+ *fill*         0x0000000020001fe0     0xc000 
+                0x000000002000dfe0                . = ALIGN (0x8)
+                0x000000002000dfe0                _estack = .
+                0x000000002000dfe0                . = ALIGN (0x4)
+                0x000000002000dfe0                _end = .
+                0x0000000000003ff0                _binfo_start = 0x3ff0
+
+.binfo          0x0000000000003ff0       0x10
+ *(.binfo)
+ .binfo         0x0000000000003ff0       0x10 build/orc_io_xtlless/msc.o
+                0x0000000000003ff0                binfo
+OUTPUT(build/orc_io_xtlless/bootloader-orc_io_xtlless-v3.16.0-19-g4365018.elf elf32-littlearm)
+
+.debug_info     0x0000000000000000    0x17e95
+ .debug_info    0x0000000000000000     0x15dd build/orc_io_xtlless/flash_samd51.o
+ .debug_info    0x00000000000015dd     0x32f3 build/orc_io_xtlless/init_samd51.o
+ .debug_info    0x00000000000048d0      0xb83 build/orc_io_xtlless/startup_samd51.o
+ .debug_info    0x0000000000005453     0x46ae build/orc_io_xtlless/usart_sam_ba.o
+ .debug_info    0x0000000000009b01      0xd86 build/orc_io_xtlless/utils.o
+ .debug_info    0x000000000000a887     0x4e3e build/orc_io_xtlless/cdc_enumerate.o
+ .debug_info    0x000000000000f6c5     0x10a3 build/orc_io_xtlless/fat.o
+ .debug_info    0x0000000000010768     0x17a0 build/orc_io_xtlless/main.o
+ .debug_info    0x0000000000011f08     0x3c04 build/orc_io_xtlless/msc.o
+ .debug_info    0x0000000000015b0c      0xf83 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_info    0x0000000000016a8f     0x1406 build/orc_io_xtlless/hid.o
+
+.debug_abbrev   0x0000000000000000     0x2850
+ .debug_abbrev  0x0000000000000000      0x350 build/orc_io_xtlless/flash_samd51.o
+ .debug_abbrev  0x0000000000000350      0x300 build/orc_io_xtlless/init_samd51.o
+ .debug_abbrev  0x0000000000000650      0x15c build/orc_io_xtlless/startup_samd51.o
+ .debug_abbrev  0x00000000000007ac      0x53a build/orc_io_xtlless/usart_sam_ba.o
+ .debug_abbrev  0x0000000000000ce6      0x309 build/orc_io_xtlless/utils.o
+ .debug_abbrev  0x0000000000000fef      0x4da build/orc_io_xtlless/cdc_enumerate.o
+ .debug_abbrev  0x00000000000014c9      0x35b build/orc_io_xtlless/fat.o
+ .debug_abbrev  0x0000000000001824      0x350 build/orc_io_xtlless/main.o
+ .debug_abbrev  0x0000000000001b74      0x575 build/orc_io_xtlless/msc.o
+ .debug_abbrev  0x00000000000020e9      0x385 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_abbrev  0x000000000000246e      0x3e2 build/orc_io_xtlless/hid.o
+
+.debug_loc      0x0000000000000000     0x424a
+ .debug_loc     0x0000000000000000      0x55b build/orc_io_xtlless/flash_samd51.o
+ .debug_loc     0x000000000000055b       0x3f build/orc_io_xtlless/init_samd51.o
+ .debug_loc     0x000000000000059a       0x4b build/orc_io_xtlless/startup_samd51.o
+ .debug_loc     0x00000000000005e5      0x92a build/orc_io_xtlless/usart_sam_ba.o
+ .debug_loc     0x0000000000000f0f      0x169 build/orc_io_xtlless/utils.o
+ .debug_loc     0x0000000000001078     0x1a2f build/orc_io_xtlless/cdc_enumerate.o
+ .debug_loc     0x0000000000002aa7      0x6c0 build/orc_io_xtlless/fat.o
+ .debug_loc     0x0000000000003167       0x9f build/orc_io_xtlless/main.o
+ .debug_loc     0x0000000000003206      0x580 build/orc_io_xtlless/msc.o
+ .debug_loc     0x0000000000003786      0x24a build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_loc     0x00000000000039d0      0x87a build/orc_io_xtlless/hid.o
+
+.debug_aranges  0x0000000000000000      0x370
+ .debug_aranges
+                0x0000000000000000       0x40 build/orc_io_xtlless/flash_samd51.o
+ .debug_aranges
+                0x0000000000000040       0x28 build/orc_io_xtlless/init_samd51.o
+ .debug_aranges
+                0x0000000000000068       0x28 build/orc_io_xtlless/startup_samd51.o
+ .debug_aranges
+                0x0000000000000090       0x88 build/orc_io_xtlless/usart_sam_ba.o
+ .debug_aranges
+                0x0000000000000118       0x70 build/orc_io_xtlless/utils.o
+ .debug_aranges
+                0x0000000000000188       0x90 build/orc_io_xtlless/cdc_enumerate.o
+ .debug_aranges
+                0x0000000000000218       0x30 build/orc_io_xtlless/fat.o
+ .debug_aranges
+                0x0000000000000248       0x20 build/orc_io_xtlless/main.o
+ .debug_aranges
+                0x0000000000000268       0x80 build/orc_io_xtlless/msc.o
+ .debug_aranges
+                0x00000000000002e8       0x40 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_aranges
+                0x0000000000000328       0x48 build/orc_io_xtlless/hid.o
+
+.debug_ranges   0x0000000000000000      0xbc8
+ .debug_ranges  0x0000000000000000       0xf8 build/orc_io_xtlless/flash_samd51.o
+ .debug_ranges  0x00000000000000f8       0x50 build/orc_io_xtlless/init_samd51.o
+ .debug_ranges  0x0000000000000148       0x18 build/orc_io_xtlless/startup_samd51.o
+ .debug_ranges  0x0000000000000160      0x190 build/orc_io_xtlless/usart_sam_ba.o
+ .debug_ranges  0x00000000000002f0       0x80 build/orc_io_xtlless/utils.o
+ .debug_ranges  0x0000000000000370      0x250 build/orc_io_xtlless/cdc_enumerate.o
+ .debug_ranges  0x00000000000005c0       0xf8 build/orc_io_xtlless/fat.o
+ .debug_ranges  0x00000000000006b8       0x28 build/orc_io_xtlless/main.o
+ .debug_ranges  0x00000000000006e0      0x350 build/orc_io_xtlless/msc.o
+ .debug_ranges  0x0000000000000a30       0x78 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_ranges  0x0000000000000aa8      0x120 build/orc_io_xtlless/hid.o
+
+.debug_line     0x0000000000000000     0x22b6
+ .debug_line    0x0000000000000000      0x290 build/orc_io_xtlless/flash_samd51.o
+ .debug_line    0x0000000000000290      0x235 build/orc_io_xtlless/init_samd51.o
+ .debug_line    0x00000000000004c5      0x123 build/orc_io_xtlless/startup_samd51.o
+ .debug_line    0x00000000000005e8      0x485 build/orc_io_xtlless/usart_sam_ba.o
+ .debug_line    0x0000000000000a6d      0x2a1 build/orc_io_xtlless/utils.o
+ .debug_line    0x0000000000000d0e      0x558 build/orc_io_xtlless/cdc_enumerate.o
+ .debug_line    0x0000000000001266      0x2d7 build/orc_io_xtlless/fat.o
+ .debug_line    0x000000000000153d      0x28f build/orc_io_xtlless/main.o
+ .debug_line    0x00000000000017cc      0x532 build/orc_io_xtlless/msc.o
+ .debug_line    0x0000000000001cfe      0x2f9 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_line    0x0000000000001ff7      0x2bf build/orc_io_xtlless/hid.o
+
+.debug_str      0x0000000000000000     0x4c6e
+ .debug_str     0x0000000000000000      0x8cb build/orc_io_xtlless/flash_samd51.o
+                                        0x9b9 (size before relaxing)
+ .debug_str     0x00000000000008cb      0xf6c build/orc_io_xtlless/init_samd51.o
+                                       0x186d (size before relaxing)
+ .debug_str     0x0000000000001837      0xb6b build/orc_io_xtlless/startup_samd51.o
+                                        0xda5 (size before relaxing)
+ .debug_str     0x00000000000023a2      0xb99 build/orc_io_xtlless/usart_sam_ba.o
+                                       0x1637 (size before relaxing)
+ .debug_str     0x0000000000002f3b       0xc3 build/orc_io_xtlless/utils.o
+                                        0x74b (size before relaxing)
+ .debug_str     0x0000000000002ffe      0xa75 build/orc_io_xtlless/cdc_enumerate.o
+                                       0x17a8 (size before relaxing)
+ .debug_str     0x0000000000003a73      0x29f build/orc_io_xtlless/fat.o
+                                        0x938 (size before relaxing)
+ .debug_str     0x0000000000003d12      0x2d8 build/orc_io_xtlless/main.o
+                                        0xa20 (size before relaxing)
+ .debug_str     0x0000000000003fea      0x9dc build/orc_io_xtlless/msc.o
+                                       0x191e (size before relaxing)
+ .debug_str     0x00000000000049c6       0xa9 build/orc_io_xtlless/sam_ba_monitor.o
+                                        0x7e1 (size before relaxing)
+ .debug_str     0x0000000000004a6f      0x1ff build/orc_io_xtlless/hid.o
+                                        0x923 (size before relaxing)
+
+.comment        0x0000000000000000       0x7f
+ .comment       0x0000000000000000       0x7f build/orc_io_xtlless/flash_samd51.o
+                                         0x80 (size before relaxing)
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/init_samd51.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/startup_samd51.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/usart_sam_ba.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/utils.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/cdc_enumerate.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/fat.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/main.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/msc.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/sam_ba_monitor.o
+ .comment       0x000000000000007f       0x80 build/orc_io_xtlless/hid.o
+
+.ARM.attributes
+                0x0000000000000000       0x31
+ .ARM.attributes
+                0x0000000000000000       0x33 build/orc_io_xtlless/flash_samd51.o
+ .ARM.attributes
+                0x0000000000000033       0x33 build/orc_io_xtlless/init_samd51.o
+ .ARM.attributes
+                0x0000000000000066       0x33 build/orc_io_xtlless/startup_samd51.o
+ .ARM.attributes
+                0x0000000000000099       0x33 build/orc_io_xtlless/usart_sam_ba.o
+ .ARM.attributes
+                0x00000000000000cc       0x33 build/orc_io_xtlless/utils.o
+ .ARM.attributes
+                0x00000000000000ff       0x33 build/orc_io_xtlless/cdc_enumerate.o
+ .ARM.attributes
+                0x0000000000000132       0x33 build/orc_io_xtlless/fat.o
+ .ARM.attributes
+                0x0000000000000165       0x33 build/orc_io_xtlless/main.o
+ .ARM.attributes
+                0x0000000000000198       0x33 build/orc_io_xtlless/msc.o
+ .ARM.attributes
+                0x00000000000001cb       0x33 build/orc_io_xtlless/sam_ba_monitor.o
+ .ARM.attributes
+                0x00000000000001fe       0x33 build/orc_io_xtlless/hid.o
+ .ARM.attributes
+                0x0000000000000231       0x2e /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x000000000000025f       0x2e /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x000000000000028d       0x17 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+
+.debug_frame    0x0000000000000000      0xa20
+ .debug_frame   0x0000000000000000       0xac build/orc_io_xtlless/flash_samd51.o
+ .debug_frame   0x00000000000000ac       0x40 build/orc_io_xtlless/init_samd51.o
+ .debug_frame   0x00000000000000ec       0x38 build/orc_io_xtlless/startup_samd51.o
+ .debug_frame   0x0000000000000124      0x1b0 build/orc_io_xtlless/usart_sam_ba.o
+ .debug_frame   0x00000000000002d4      0x120 build/orc_io_xtlless/utils.o
+ .debug_frame   0x00000000000003f4      0x1d0 build/orc_io_xtlless/cdc_enumerate.o
+ .debug_frame   0x00000000000005c4       0x98 build/orc_io_xtlless/fat.o
+ .debug_frame   0x000000000000065c       0x30 build/orc_io_xtlless/main.o
+ .debug_frame   0x000000000000068c      0x1b4 build/orc_io_xtlless/msc.o
+ .debug_frame   0x0000000000000840       0x90 build/orc_io_xtlless/sam_ba_monitor.o
+ .debug_frame   0x00000000000008d0      0x108 build/orc_io_xtlless/hid.o
+ .debug_frame   0x00000000000009d8       0x28 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x0000000000000a00       0x20 /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+
+Cross Reference Table
+
+Symbol                                            File
+AC_Handler                                        build/orc_io_xtlless/startup_samd51.o
+ADC0_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+ADC0_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+ADC1_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+ADC1_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+AES_Handler                                       build/orc_io_xtlless/startup_samd51.o
+AT91F_InitUSB                                     build/orc_io_xtlless/cdc_enumerate.o
+AT91F_USB_SendZlp                                 build/orc_io_xtlless/cdc_enumerate.o
+BusFault_Handler                                  build/orc_io_xtlless/startup_samd51.o
+CAN0_Handler                                      build/orc_io_xtlless/startup_samd51.o
+CAN1_Handler                                      build/orc_io_xtlless/startup_samd51.o
+DAC_0_Handler                                     build/orc_io_xtlless/startup_samd51.o
+DAC_1_Handler                                     build/orc_io_xtlless/startup_samd51.o
+DAC_2_Handler                                     build/orc_io_xtlless/startup_samd51.o
+DAC_3_Handler                                     build/orc_io_xtlless/startup_samd51.o
+DAC_4_Handler                                     build/orc_io_xtlless/startup_samd51.o
+DMAC_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+DMAC_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+DMAC_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+DMAC_3_Handler                                    build/orc_io_xtlless/startup_samd51.o
+DMAC_4_Handler                                    build/orc_io_xtlless/startup_samd51.o
+DebugMon_Handler                                  build/orc_io_xtlless/startup_samd51.o
+Dummy_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_0_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_10_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_11_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_12_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_13_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_14_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_15_Handler                                    build/orc_io_xtlless/startup_samd51.o
+EIC_1_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_2_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_3_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_4_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_5_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_6_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_7_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_8_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EIC_9_Handler                                     build/orc_io_xtlless/startup_samd51.o
+EVSYS_0_Handler                                   build/orc_io_xtlless/startup_samd51.o
+EVSYS_1_Handler                                   build/orc_io_xtlless/startup_samd51.o
+EVSYS_2_Handler                                   build/orc_io_xtlless/startup_samd51.o
+EVSYS_3_Handler                                   build/orc_io_xtlless/startup_samd51.o
+EVSYS_4_Handler                                   build/orc_io_xtlless/startup_samd51.o
+FREQM_Handler                                     build/orc_io_xtlless/startup_samd51.o
+HardFault_Handler                                 build/orc_io_xtlless/startup_samd51.o
+I2S_Handler                                       build/orc_io_xtlless/startup_samd51.o
+ICM_Handler                                       build/orc_io_xtlless/startup_samd51.o
+MCLK_Handler                                      build/orc_io_xtlless/startup_samd51.o
+MemManage_Handler                                 build/orc_io_xtlless/startup_samd51.o
+NMI_Handler                                       build/orc_io_xtlless/startup_samd51.o
+NVMCTRL_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+NVMCTRL_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+OSC32KCTRL_Handler                                build/orc_io_xtlless/startup_samd51.o
+OSCCTRL_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+OSCCTRL_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+OSCCTRL_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+OSCCTRL_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+OSCCTRL_4_Handler                                 build/orc_io_xtlless/startup_samd51.o
+PAC_Handler                                       build/orc_io_xtlless/startup_samd51.o
+PCC_Handler                                       build/orc_io_xtlless/startup_samd51.o
+PDEC_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+PDEC_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+PDEC_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+PM_Handler                                        build/orc_io_xtlless/startup_samd51.o
+PUKCC_Handler                                     build/orc_io_xtlless/startup_samd51.o
+PendSV_Handler                                    build/orc_io_xtlless/startup_samd51.o
+QSPI_Handler                                      build/orc_io_xtlless/startup_samd51.o
+RAMECC_Handler                                    build/orc_io_xtlless/startup_samd51.o
+RGBLED_set_color                                  build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+                                                  build/orc_io_xtlless/main.o
+RTC_Handler                                       build/orc_io_xtlless/startup_samd51.o
+Reset_Handler                                     build/orc_io_xtlless/startup_samd51.o
+SDHC0_Handler                                     build/orc_io_xtlless/startup_samd51.o
+SERCOM0_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM0_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM0_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM0_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM1_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM1_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM1_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM1_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM2_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM2_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM2_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM2_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM3_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM3_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM3_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM3_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM4_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM4_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM4_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM4_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM5_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM5_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM5_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM5_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM6_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM6_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM6_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM6_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM7_0_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM7_1_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM7_2_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SERCOM7_3_Handler                                 build/orc_io_xtlless/startup_samd51.o
+SUPC_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+SUPC_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+SVC_Handler                                       build/orc_io_xtlless/startup_samd51.o
+SysTick_Handler                                   build/orc_io_xtlless/init_samd51.o
+TAL_0_Handler                                     build/orc_io_xtlless/startup_samd51.o
+TAL_1_Handler                                     build/orc_io_xtlless/startup_samd51.o
+TC0_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC1_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC2_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC3_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC4_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC5_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC6_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TC7_Handler                                       build/orc_io_xtlless/startup_samd51.o
+TCC0_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_3_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_4_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_5_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC0_6_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC1_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC1_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC1_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC1_3_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC1_4_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC2_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC2_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC2_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC2_3_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC3_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC3_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC3_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC4_0_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC4_1_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TCC4_2_Handler                                    build/orc_io_xtlless/startup_samd51.o
+TRNG_Handler                                      build/orc_io_xtlless/startup_samd51.o
+USB_0_Handler                                     build/orc_io_xtlless/startup_samd51.o
+USB_1_Handler                                     build/orc_io_xtlless/startup_samd51.o
+USB_2_Handler                                     build/orc_io_xtlless/startup_samd51.o
+USB_3_Handler                                     build/orc_io_xtlless/startup_samd51.o
+USB_Ok                                            build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/msc.o
+                                                  build/orc_io_xtlless/main.o
+USB_Read                                          build/orc_io_xtlless/cdc_enumerate.o
+USB_ReadBlocking                                  build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/msc.o
+USB_ReadCore                                      build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+USB_Write                                         build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/msc.o
+USB_WriteCore                                     build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+UsageFault_Handler                                build/orc_io_xtlless/startup_samd51.o
+WDT_Handler                                       build/orc_io_xtlless/startup_samd51.o
+_erelocate                                        build/orc_io_xtlless/startup_samd51.o
+_estack                                           build/orc_io_xtlless/startup_samd51.o
+_etext                                            build/orc_io_xtlless/startup_samd51.o
+_ezero                                            build/orc_io_xtlless/startup_samd51.o
+_sfixed                                           build/orc_io_xtlless/startup_samd51.o
+_srelocate                                        build/orc_io_xtlless/startup_samd51.o
+_szero                                            build/orc_io_xtlless/startup_samd51.o
+add_crc                                           build/orc_io_xtlless/usart_sam_ba.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+arrowLogo                                         build/orc_io_xtlless/images.o
+b_sam_ba_interface_usart                          build/orc_io_xtlless/sam_ba_monitor.o
+b_sharp_received                                  build/orc_io_xtlless/usart_sam_ba.o
+binfo                                             build/orc_io_xtlless/msc.o
+block_erased                                      build/orc_io_xtlless/flash_samd51.o
+buffer_rx_usart                                   build/orc_io_xtlless/usart_sam_ba.o
+buffer_tx_usart                                   build/orc_io_xtlless/usart_sam_ba.o
+call_applet                                       build/orc_io_xtlless/sam_ba_monitor.o
+cdc_is_rx_ready                                   build/orc_io_xtlless/cdc_enumerate.o
+cdc_read_buf                                      build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+cdc_read_buf_xmd                                  build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+cdc_write_buf                                     build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+cdc_write_buf_xmd                                 build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+cfgDescriptor                                     build/orc_io_xtlless/cdc_enumerate.o
+command                                           build/orc_io_xtlless/sam_ba_monitor.o
+copy_words                                        build/orc_io_xtlless/flash_samd51.o
+                                                  build/orc_io_xtlless/hid.o
+ctrlOutCache                                      build/orc_io_xtlless/cdc_enumerate.o
+current_cpu_frequency_MHz                         build/orc_io_xtlless/init_samd51.o
+current_number                                    build/orc_io_xtlless/sam_ba_monitor.o
+data                                              build/orc_io_xtlless/sam_ba_monitor.o
+delay                                             build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/main.o
+devDescriptor                                     build/orc_io_xtlless/cdc_enumerate.o
+endpointCache                                     build/orc_io_xtlless/cdc_enumerate.o
+error_timeout                                     build/orc_io_xtlless/usart_sam_ba.o
+exception_table                                   build/orc_io_xtlless/startup_samd51.o
+fileLogo                                          build/orc_io_xtlless/images.o
+flash_erase_block                                 build/orc_io_xtlless/flash_samd51.o
+flash_erase_to_end                                build/orc_io_xtlless/flash_samd51.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+flash_write_row                                   build/orc_io_xtlless/flash_samd51.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/fat.o
+flash_write_words                                 build/orc_io_xtlless/flash_samd51.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+font8                                             build/orc_io_xtlless/images.o
+getPacket                                         build/orc_io_xtlless/usart_sam_ba.o
+handoverPrep                                      build/orc_io_xtlless/msc.o
+                                                  build/orc_io_xtlless/hid.o
+hidCfgDescriptor                                  build/orc_io_xtlless/cdc_enumerate.o
+hidDescriptor                                     build/orc_io_xtlless/cdc_enumerate.o
+hidHandoverLoop                                   build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+i                                                 build/orc_io_xtlless/sam_ba_monitor.o
+idx_rx_read                                       build/orc_io_xtlless/usart_sam_ba.o
+idx_rx_write                                      build/orc_io_xtlless/usart_sam_ba.o
+idx_tx_read                                       build/orc_io_xtlless/usart_sam_ba.o
+idx_tx_write                                      build/orc_io_xtlless/usart_sam_ba.o
+indexFile                                         build/orc_io_xtlless/fat.o
+infoUf2File                                       build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+j                                                 build/orc_io_xtlless/sam_ba_monitor.o
+led_init                                          build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/main.o
+led_signal                                        build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+                                                  build/orc_io_xtlless/msc.o
+led_tick                                          build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/init_samd51.o
+led_tick_on                                       build/orc_io_xtlless/utils.o
+led_tick_step                                     build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/main.o
+length                                            build/orc_io_xtlless/sam_ba_monitor.o
+main                                              build/orc_io_xtlless/main.o
+                                                  build/orc_io_xtlless/startup_samd51.o
+memcpy                                            /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memcpy-stub.o)
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+                                                  build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/flash_samd51.o
+memset                                            /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-memset.o)
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+                                                  build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/cdc_enumerate.o
+mode_of_transfer                                  build/orc_io_xtlless/usart_sam_ba.o
+mscReset                                          build/orc_io_xtlless/msc.o
+msc_reset                                         build/orc_io_xtlless/msc.o
+padded_memcpy                                     build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/msc.o
+panic                                             build/orc_io_xtlless/utils.o
+pendriveLogo                                      build/orc_io_xtlless/images.o
+process_core                                      build/orc_io_xtlless/hid.o
+process_hid                                       build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+process_msc                                       build/orc_io_xtlless/msc.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+ptr                                               build/orc_io_xtlless/sam_ba_monitor.o
+ptr_data                                          build/orc_io_xtlless/sam_ba_monitor.o
+put_uint32                                        build/orc_io_xtlless/sam_ba_monitor.o
+read_block                                        build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/msc.o
+recv_hf2                                          build/orc_io_xtlless/hid.o
+resetHorizon                                      build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/main.o
+                                                  build/orc_io_xtlless/fat.o
+resetIntoApp                                      build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+resetIntoBootloader                               build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/msc.o
+reset_ep                                          build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/msc.o
+row_same                                          build/orc_io_xtlless/flash_samd51.o
+sam_ba_monitor_init                               build/orc_io_xtlless/sam_ba_monitor.o
+sam_ba_monitor_run                                build/orc_io_xtlless/sam_ba_monitor.o
+                                                  build/orc_io_xtlless/main.o
+sam_ba_putdata_term                               build/orc_io_xtlless/sam_ba_monitor.o
+send_hf2                                          build/orc_io_xtlless/hid.o
+send_hf2_response                                 build/orc_io_xtlless/hid.o
+size_of_data                                      build/orc_io_xtlless/usart_sam_ba.o
+sp                                                build/orc_io_xtlless/sam_ba_monitor.o
+stall_ep                                          build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/msc.o
+strlen                                            /usr/bin/../lib/gcc/arm-none-eabi/7.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m/libg_nano.a(lib_a-strlen.o)
+                                                  build/orc_io_xtlless/hid.o
+                                                  build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/cdc_enumerate.o
+system_init                                       build/orc_io_xtlless/init_samd51.o
+                                                  build/orc_io_xtlless/main.o
+timerHigh                                         build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/main.o
+                                                  build/orc_io_xtlless/fat.o
+timerTick                                         build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/cdc_enumerate.o
+try_read_cbw                                      build/orc_io_xtlless/msc.o
+u32tmp                                            build/orc_io_xtlless/sam_ba_monitor.o
+uart_basic_init                                   build/orc_io_xtlless/uart_driver.o
+                                                  build/orc_io_xtlless/usart_sam_ba.o
+uart_disable                                      build/orc_io_xtlless/uart_driver.o
+                                                  build/orc_io_xtlless/usart_sam_ba.o
+uart_drv_error_flag                               build/orc_io_xtlless/uart_driver.o
+uart_get_sercom_index                             build/orc_io_xtlless/uart_driver.o
+uart_read_buffer_polled                           build/orc_io_xtlless/uart_driver.o
+uart_read_byte                                    build/orc_io_xtlless/uart_driver.o
+                                                  build/orc_io_xtlless/usart_sam_ba.o
+uart_write_buffer_polled                          build/orc_io_xtlless/uart_driver.o
+uart_write_byte                                   build/orc_io_xtlless/uart_driver.o
+                                                  build/orc_io_xtlless/usart_sam_ba.o
+udd_ep_set_halt                                   build/orc_io_xtlless/msc.o
+udi_msc_csw_send                                  build/orc_io_xtlless/msc.o
+usart_close                                       build/orc_io_xtlless/usart_sam_ba.o
+usart_getc                                        build/orc_io_xtlless/usart_sam_ba.o
+usart_getdata                                     build/orc_io_xtlless/usart_sam_ba.o
+usart_getdata_xmd                                 build/orc_io_xtlless/usart_sam_ba.o
+usart_is_rx_ready                                 build/orc_io_xtlless/usart_sam_ba.o
+usart_open                                        build/orc_io_xtlless/usart_sam_ba.o
+usart_putc                                        build/orc_io_xtlless/usart_sam_ba.o
+usart_putdata                                     build/orc_io_xtlless/usart_sam_ba.o
+usart_putdata_xmd                                 build/orc_io_xtlless/usart_sam_ba.o
+usart_readc                                       build/orc_io_xtlless/usart_sam_ba.o
+usart_sharp_received                              build/orc_io_xtlless/usart_sam_ba.o
+usb_endpoint_table                                build/orc_io_xtlless/cdc_enumerate.o
+usb_init                                          build/orc_io_xtlless/cdc_enumerate.o
+                                                  build/orc_io_xtlless/main.o
+writeNum                                          build/orc_io_xtlless/utils.o
+                                                  build/orc_io_xtlless/sam_ba_monitor.o
+                                                  build/orc_io_xtlless/cdc_enumerate.o
+write_block                                       build/orc_io_xtlless/fat.o
+                                                  build/orc_io_xtlless/msc.o
